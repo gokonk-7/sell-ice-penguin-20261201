@@ -29,3 +29,7 @@ This writes the pitch to `/output/entry.txt` (or to the path in
 [![Competition](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![Rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/gokonk-7/sell-ice-penguin-20261201/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![Reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/gokonk-7/sell-ice-penguin-20261201/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
